@@ -1,0 +1,12 @@
+.parent span {
+    color: blue;
+} 
+/* Put first so that all spans in nested in ".parent" class are colored first then specify the span in ".child" class with red */
+
+.child span {
+    color: red
+}
+
+.parent p, .title {
+    color: green
+}
