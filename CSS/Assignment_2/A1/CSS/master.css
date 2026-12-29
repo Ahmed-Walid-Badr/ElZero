@@ -1,0 +1,61 @@
+#shape1 {
+    display: inline-block;
+    background-color: #eee;
+
+    border-width: 5px;
+    border-style: solid;
+    border-color: red;
+
+
+    outline-style: solid ;
+    outline-width: 2px;
+    outline-color: black;
+    /* Can use the short hand property "outline" for outline-width, outline-style & outline-color */
+
+    margin: 2px;
+    width: 75px;
+    height: 50px;
+    padding: 20px 0 0 20px ;
+}
+
+#shape2 {
+    display: inline-block;
+    background-color: #eee;
+
+    border-width: 5px;
+    border-style: solid;
+    border-color: blue green;
+    /* Can use the short hand property "border" for both border-width & border-style but not border-color 
+        as shorthands support one value for each included property & we want to set multiple values to the border-color */
+
+    outline-style: solid ;
+    outline-width: 2px;
+    outline-color: black;
+
+
+    margin: 2px;
+    width: 75px;
+    height: 50px;
+    padding: 20px 0 0 20px ;
+}
+
+#shape3 {
+    display: inline-block;
+    background-color: #eee;
+
+    border-width: 5px;
+    border-style: dashed;
+    border-color: red green blue yellow;
+    /* Can use the short hand property "border" for both border-width & border-style but not border-color 
+        as shorthands support one value for each included property & we want to set multiple values to the border-color */
+
+    outline-style: solid ;
+    outline-width: 2px;
+    outline-color: black;
+
+
+    margin: 2px;
+    width: 75px;
+    height: 50px;
+    padding: 20px 0 0 20px ;
+}
