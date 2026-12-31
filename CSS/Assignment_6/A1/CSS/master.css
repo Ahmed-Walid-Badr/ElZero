@@ -1,0 +1,46 @@
+main {
+    background-color: #eee;
+    width: 1000px;
+    padding: 0;
+    text-align: center;
+    overflow: hidden;
+}
+
+section {
+    background-color: inherit;
+    width: inherit;
+}
+
+p {
+    background-color: #dfdddd;
+    margin: 15px 15px 0 0;
+    float: left;
+    width: calc(100% - 30px);
+}
+
+.clear {
+    clear: both;
+}
+
+.S3 {
+    margin-bottom: 15px;
+}
+
+.full,
+.S1,
+.S2,
+.S3 {
+    margin-left: 15px;
+}
+
+.S1 p {
+    width: calc((100% - 60px)/3);
+}
+
+.S2 p {
+    width: calc((100% - 45px)/2);
+}
+
+.S3 p {
+    width: calc((100% - 75px)/4);
+}
