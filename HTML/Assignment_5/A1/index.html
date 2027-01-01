@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>AYZ Stores</title>
+        <meta name="descritpion" content="Find premium quality, fair price clothes on AYZ Stores">
+    </head>
+
+    <body>
+        <header>
+            <h1>Welcome, Ahmed</h1>
+
+            <nav>
+            <a href="">Home</a>
+            <a href="">Discounts</a>
+            <a href="">Cart</a>
+            <a href="">About</a>
+            <a href="">Settings</a>
+            <a href="">Logout</a>
+            </nav>
+
+        </header>
+
+        <main>
+            <h2>Top-Sellers</h2>
+
+            <article> <!--A standalone semantic element where it alone gives one specific meaning / makes sense alone without needing to be in a context-->
+                <h3>Oversized Heavyweight Hoodie</h3>
+                <p>Description: 100% brushed cotton fleece, 450 GSM. Soft interior with a relaxed drop-shoulder fit.</p>
+                <p>Price: <del>850 EGP</del> <strong>750 EGP</strong></p>
+
+                <figure> <!--A semantic element that contains media / other figures like code-->
+                    <img src="images/Top-Sellers_Oversized_Heavyweight_Hoodie.jpeg" alt="A model wearing Oversized Heavyweight Hoodie" height="200">
+                    <!-- 
+                    <figcaption></figcaption> => To write the caption of a figure (for example image/ code) & must be the first/ last element in it . 
+                    Better than <p></p> as it directly binds the label in it to the figure's block (no margins in-between)
+                    Not needed here so won't be written
+                    -->
+                </figure>
+
+                <a href="">Full Details</a>
+            </article>
+
+            <hr>
+
+            <article>
+                <h3>Minimalist Boxy T-Shirt</h3>
+                <p>Description: 100% combed cotton, 240 GSM. Breathable heavyweight jersey with a clean, slightly cropped fit.</p>
+                <p>Price: <del>420 EGP</del> <strong>350 EGP</strong></p>
+
+                <figure>
+                    <img src="images/Top-Sellers_Minimalist_Boxy_T-Shirt.jpeg" alt="A model wearing Minimalist Boxy T-Shirt" height="200">
+                </figure>
+
+                <a href="">Full Details</a>
+            </article>
+
+            <hr>
+
+            <article>
+                <h3>Quarter-Zip Pullover</h3>
+                <p>Description: Cotton-poly loopback French terry. Structured stand collar with a smooth metal zipper.</p>
+                <p>Price: <del>720 EGP</del> <strong>620 EGP</strong></p>
+
+                <figure>
+                    <img src="images/Top-Sellers_Quarter-Zip_Pullover.jpeg" alt="A model wearing Quarter-Zip Pullover" height="200">
+                </figure>
+                
+                <a href="">Full Details</a>
+            </article>
+        </main>
+
+        <aside>
+            <h2>Categories</h2>
+
+            <section id="hats">
+                <h3>Hats</h3>
+
+                <ul>
+                    <li><a href="">Caps</a></li>
+                    <li><a href="">Flat Caps</a></li>
+                </ul>
+            </section>
+
+            <section id="upper-wear">
+                <h3>Upper Wear</h3>
+
+                <ul>
+                    <li><a href="">Coats</a></li>
+                    <li><a href="">T-Shirts</a></li>
+                    <li><a href="">Shirts</a></li>
+                    <li><a href="">Pullovers</a></li>
+                </ul>
+            </section>
+
+            <section id="pants">
+                <h3>Pants</h3>
+                <ul>
+                    <li><a href="">Trainers</a></li>
+                    <li><a href="">Jeans</a></li>
+                </ul>
+
+            </section>
+        
+        </aside>
+
+        <footer>
+            <hr>
+            <span> &copy; Copyright 2026 </span>
+        </footer>
+    </body>
+</html>
+
+<!--Figure element wasn't needed as it contained only one img element per container-->

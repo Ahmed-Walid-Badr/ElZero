@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Form</title>
+    </head>
+    <body>
+        <form action="test.py" method="get">
+            <label for="user">Username</label><br>
+            <input type="text" name="username" placeholder="Username" required>
+            <hr>
+            <label for="pass">Password</label><br>
+            <input 
+            type="password" 
+            name="password" 
+            id="pass" 
+            minlength="8" 
+            maxlength="20" 
+            placeholder="Enter a strong password" 
+            required>
+            <hr>
+            <label for="phone">Mobile</label><br>
+            <input type="tel" name="phone" id="phone" placeholder="ex. +20 155449XXXX">
+            <hr>
+            <label for="mail">Email</label><br>
+            <input type="email" name="email" id="mail" placeholder="ex. example@gmail.com" required>
+            <hr>
+            <label for="subject">Subject</label><br>
+            <textarea name="subject" id="subject" cols="30" rows="10" placeholder="Write your subject here"></textarea>
+            <hr>
+            <input type="hidden" name="secret-token" value="#sjakejhaejuis47riusjs784899812wiuuwjewlajkklsajdajll">
+
+            <input type="submit" value="Send Data">
+            <input type="reset" value="Empty Form">
+        </form>
+    </body>
+</html>

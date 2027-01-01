@@ -1,0 +1,38 @@
+table {
+    
+    margin: 0 auto;
+    width: 900px;
+    height: 500px;
+    
+}
+
+caption {
+    border: 2px solid #414141;
+}
+
+th {
+    background-color: #414141;
+    color: white;
+    padding: 20px;
+}
+
+td {
+    text-align: center;
+    background-color: #eee;
+}
+
+button {
+    border: 0;
+    cursor: pointer;
+    color: white;
+    font-weight:600;
+}
+
+.view-button {
+    background-color: blue;
+}
+
+.delete-button {
+    background-color: red;
+}
+
